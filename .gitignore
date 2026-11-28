@@ -1,0 +1,16 @@
+# Saídas geradas pelo script
+saida_descritiva/
+
+# Ficheiros do R / RStudio
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Ficheiros temporários
+~$*
+*.tmp
